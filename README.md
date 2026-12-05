@@ -21,8 +21,7 @@ We also developed and deployed a Streamlit application that predicts the emotion
 **🔗 Live Application:**  
 https://urdu-emotion-app-uty2cfztliznyqlvmrbohw.streamlit.app/
 
-![Application Screenshot]
-(<img width="1918" height="895" alt="image" src="https://github.com/user-attachments/assets/73a21d8e-605e-4acd-8800-c128a4fbcca8" />)
+<img width="1918" height="895" alt="image" src="https://github.com/user-attachments/assets/73a21d8e-605e-4acd-8800-c128a4fbcca8" />
 
 ---
 
