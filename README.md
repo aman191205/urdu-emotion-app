@@ -21,8 +21,8 @@ We also developed and deployed a Streamlit application that predicts the emotion
 **🔗 Live Application:**  
 https://urdu-emotion-app-uty2cfztliznyqlvmrbohw.streamlit.app/
 
-![Application Screenshot](<img width="1918" height="895" alt="image" src="https://github.com/user-attachments/assets/73a21d8e-605e-4acd-8800-c128a4fbcca8" />
-)
+![Application Screenshot]
+(<img width="1918" height="895" alt="image" src="https://github.com/user-attachments/assets/73a21d8e-605e-4acd-8800-c128a4fbcca8" />)
 
 ---
 
@@ -231,7 +231,7 @@ urdu-emotion-app/
 ├── requirements.txt
 ├── model/
 │   └── emotion_head.pt
-├── screenshot.png
+├── cl-dlp.ipynb
 └── README.md
 ```
 
@@ -253,19 +253,6 @@ It contains the application source code, trained model weights, and supporting d
 
 ---
 
-## ☁️ Deployment
-
-We deployed our application on **Streamlit Community Cloud** using the free CPU tier and Python 3.11.
-
-### Deployment Steps
-
-1. Push the application repository to GitHub.
-2. Open [Streamlit Community Cloud](https://share.streamlit.io).
-3. Select **Create app**.
-4. Select the GitHub repository and `streamlit_app.py`.
-5. Under Advanced Settings, select Python 3.11.
-6. Click **Deploy**.
-
 ### Deployment Evaluation
 
 We tested the application on a held-out podcast episode that was not used during model training.
@@ -279,23 +266,6 @@ We tested the application on a held-out podcast episode that was not used during
 | Deployment environment | Free CPU tier |
 
 The application supports cached model loading, input validation, progress tracking, downloadable predictions, emotion-trend visualization, and a per-clip timeline.
-
----
-
-## 👥 Authors and Contributions
-
-**Deep Learning Course Project — Phase 2**  
-**BS Computer Science**  
-**FAST National University of Computer and Emerging Sciences**
-
-| Team Member | Assigned Tasks | Contributions |
-|---|---|---|
-| **Aman Imran** | Tasks 1, 2 and 3 | Data preparation, multilingual text embeddings, autoencoder-based visualization, emotion classification, Qwen–human agreement analysis, and clip-level and episode-level genre classification. |
-| **Aliza Salman** | Tasks 4, 5 and Advanced Component | Temporal emotion-trend analysis, emotion-transition matrices, confidence intervals, permutation testing, Streamlit application development and deployment, noise-transition matrix estimation, and forward loss correction experiments. |
-
-### Contribution Statement
-
-Aman Imran was responsible for data preparation, text embedding generation and visualization (Task 1), emotion classification and Qwen–human label agreement analysis (Task 2), and genre classification at both clip and episode levels (Task 3). Aliza Salman was responsible for temporal emotion-trend analysis, emotion-transition matrices and statistical testing (Task 4), Streamlit application development and deployment (Task 5), and the advanced noisy-label learning component, including noise-transition matrix estimation and forward loss correction. Both members contributed to report preparation, experimental interpretation, and project review.
 
 ---
 
@@ -321,15 +291,5 @@ Aman Imran was responsible for data preparation, text embedding generation and v
 
 ---
 
-## 🙏 Acknowledgements
-
-- Course Instructor: Ali Raza
-- [Multilingual-E5-base](https://huggingface.co/intfloat/multilingual-e5-base)
-- [XLM-RoBERTa-base](https://huggingface.co/FacebookAI/xlm-roberta-base)
-- [PyTorch](https://pytorch.org)
-- [Hugging Face Transformers](https://huggingface.co/docs/transformers)
-- [Streamlit](https://streamlit.io)
-
----
 
 *Developed as part of the Deep Learning Course Project, Fall 2026.*
